@@ -81,20 +81,6 @@ mini-otel-rezervasyon-sistemi/
 
 ---
 
-## 3 Kişilik Önerilen Görev Dağılımı
-
-Çakışma (merge conflict) yaşamadan paralel geliştirme yapabilmek için modüller 3 ana sorumluluk alanına ayrılmıştır:
-
-| Ekip Üyesi | Sorumluluk Alanı | İlgili Dosyalar |
-| :--- | :--- | :--- |
-| **1. Kişi** | **OOP Modeller, JSON Veri Katmanı, Doğrulama & Ana Çerçeve** | `main.py`, `src/config.py`, `src/models/*`, `src/storage/*`, `src/utils/validators.py`, `src/ui/app.py`, `src/ui/welcome_view.py` |
-| **2. Kişi** | **Rezervasyon Algoritması & Müşteri Paneli (Tkinter)** | `src/services/reservation_service.py`, `src/ui/customer/*`, `tests/test_reservation_algorithm.py` |
-| **3. Kişi** | **Oda/Rapor/Auth Servisleri & Yönetici Paneli (Tkinter)** | `src/services/auth_service.py`, `src/services/room_service.py`, `src/services/report_service.py`, `src/ui/admin/*` |
-
-> **Ortak Görev:** `docs/akis_semalari/`, `docs/rapor/` (yazılım proje dokümanı) ve `docs/sunum/` hazırlığı.
-
----
-
 ## Kurulum ve Çalıştırma
 
 Proje Python standart kütüphanesi ile gelen **Tkinter** arayüzünü kullanır.
